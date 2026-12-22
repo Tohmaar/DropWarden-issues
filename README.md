@@ -12,15 +12,19 @@ Guardian of your drops: a browser extension for Chrome, Edge, Brave, Opera and F
 - Pick a game from the full list of games with drops (or type to filter), per platform.
 - Finds a live stream with drops enabled and watches it muted in the background.
 - Real-time drop progress, estimated time left, per-game and per-session counters.
-- Auto-claims drops and Twitch channel points, accepts mature-content gates (optional).
+- Auto-claims drops.
 - Queue with "up next", auto mode, automatic rotation when a campaign is finished.
-- Stream quality, schedule, blocked and preferred channels, Discord webhook.
+- Blocked and preferred channels.
 - 14 languages, English by default.
 
 ## DropWarden Pro (paid)
 
 Core farming is free. DropWarden Pro is an optional paid digital license for the extension that adds:
 
+- automatic Twitch channel points claiming;
+- automatic acceptance of mature-content gates;
+- stream quality choice and farming schedule;
+- Discord webhook;
 - accent color themes;
 - new-game alerts;
 - CSV export.
