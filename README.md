@@ -27,11 +27,11 @@ Core farming is free. DropWarden Pro is an optional paid digital license for the
 
 It is sold as three plans:
 
-| Plan | Billing |
-| --- | --- |
-| Monthly | recurring subscription, billed every month |
-| Yearly | recurring subscription, billed every year |
-| Lifetime | one-time payment |
+| Plan | Price | Billing |
+| --- | --- | --- |
+| Monthly | €2.99 | recurring subscription, billed every month |
+| Yearly | €19.99 | recurring subscription, billed every year |
+| Lifetime | €49.99 | one-time payment |
 
 Buy it from the Pro section of the extension, which opens a payment page hosted by Stripe. Payments are processed by Stripe; DropWarden never sees your card details. The license is activated with the email used for the purchase and a password.
 
