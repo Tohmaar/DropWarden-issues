@@ -1,0 +1,17 @@
+name: Bug report
+description: Something does not work
+labels: [bug]
+body:
+  - type: textarea
+    attributes:
+      label: What happened
+      description: Never post a license key, password, token, webhook URL or email address.
+    validations:
+      required: true
+  - type: dropdown
+    attributes:
+      label: Platform
+      options: [Twitch, Kick, Both]
+  - type: input
+    attributes:
+      label: Browser and extension version
