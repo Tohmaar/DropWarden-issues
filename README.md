@@ -1,13 +1,54 @@
 # DropWarden
 
-Guardian of your drops: a browser extension that farms Twitch and Kick drops.
+Guardian of your drops: a browser extension for Chrome, Edge, Brave, Opera and Firefox that farms Twitch and Kick drops for you.
 
-- [Firefox](https://addons.mozilla.org/firefox/addon/dropwarden/)
-- [Chrome, Edge, Brave](https://chromewebstore.google.com/detail/akjcemipehghonboaifmgckonoepmgnf)
-- [Privacy policy](https://tohmaar.github.io/DropWarden-issues/PRIVACY.html)
+## Get the extension
+
+- [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/dropwarden/)
+- [Chrome Web Store (Chrome, Edge, Brave, Opera)](https://chromewebstore.google.com/detail/akjcemipehghonboaifmgckonoepmgnf)
+
+## Features
+
+- Pick a game from the full list of games with drops (or type to filter), per platform.
+- Finds a live stream with drops enabled and watches it muted in the background.
+- Real-time drop progress, estimated time left, per-game and per-session counters.
+- Auto-claims drops and Twitch channel points, accepts mature-content gates (optional).
+- Queue with "up next", auto mode, automatic rotation when a campaign is finished.
+- Stream quality, schedule, blocked and preferred channels, Discord webhook.
+- 14 languages, English by default.
+
+## DropWarden Pro (paid)
+
+Core farming is free. DropWarden Pro is an optional paid digital license for the extension that adds:
+
+- accent color themes;
+- new-game alerts;
+- CSV export.
+
+It is sold as three plans:
+
+| Plan | Billing |
+| --- | --- |
+| Monthly | recurring subscription, billed every month |
+| Yearly | recurring subscription, billed every year |
+| Lifetime | one-time payment |
+
+Buy it from the Pro section of the extension, which opens a payment page hosted by Stripe. Payments are processed by Stripe; DropWarden never sees your card details. The license is activated with the email used for the purchase and a password.
+
+## Privacy
+
+[Privacy policy](https://tohmaar.github.io/DropWarden-issues/PRIVACY.html)
+
+## Contact
+
+[contact.dropwarden@gmail.com](mailto:contact.dropwarden@gmail.com)
 
 ## Bugs and ideas
 
 [Open an issue](https://github.com/Tohmaar/DropWarden-issues/issues/new/choose). Issues are public: never post a license key, password, token, webhook URL or email address.
 
-This repository holds no source code. Not affiliated with Twitch or Kick.
+## Notes
+
+Sign in to Twitch and/or Kick in the same browser. Automating third-party sites may be restricted by their terms: use at your own risk.
+
+DropWarden is an independent project by Tohmaar, not affiliated with or endorsed by Twitch or Kick.

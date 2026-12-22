@@ -24,6 +24,6 @@ If you buy DropWarden Pro, the extension sends your license key to the DropWarde
 - Host access to `twitch.tv` and `kick.com`: required to automate those two sites.
 
 ## Contact
-Tohmaar – https://github.com/Tohmaar/DropWarden-issues/issues
+Tohmaar – [contact.dropwarden@gmail.com](mailto:contact.dropwarden@gmail.com) – https://github.com/Tohmaar/DropWarden-issues/issues
 
 DropWarden is an independent project, not affiliated with or endorsed by Twitch or Kick.
