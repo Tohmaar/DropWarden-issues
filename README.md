@@ -35,6 +35,11 @@ It is sold as three plans:
 
 Buy it from the Pro section of the extension, which opens a payment page hosted by Stripe. Payments are processed by Stripe; DropWarden never sees your card details. The license is activated with the email used for the purchase and a password.
 
+## Refunds and cancellation
+
+- Refunds are given on simple request within 14 days of purchase: write to [contact.dropwarden@gmail.com](mailto:contact.dropwarden@gmail.com).
+- A subscription can be cancelled at any time. Beyond those 14 days, the period already started is not refunded.
+
 ## Privacy
 
 [Privacy policy](https://tohmaar.github.io/DropWarden-issues/PRIVACY.html)
